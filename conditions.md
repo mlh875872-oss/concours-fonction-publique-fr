@@ -1,6 +1,6 @@
 # Conditions d'accès
 
-Niveau M1 (bac+4) = niveau 6. Il ouvre les concours « licence / niveau 6 » (catégorie A) et ceux de niveau inférieur. Les concours « master / niveau 7 » ne sont pas accessibles avec un M1 seul.
+Niveau M1 (bac+4) = niveau 6. Il ouvre les concours « licence / niveau 6 » (catégorie A) et ceux de niveau inférieur.
 
 Source principale : service-public.gouv.fr (page « Concours de la fonction publique », vérifiée le 11 septembre 2026).
 
@@ -47,7 +47,7 @@ La demande d'équivalence se fait au moment de l'inscription.
 - **Attaché territorial** : licence.
 - **IRA** : licence, ou titre classé au moins au niveau II (ancienne nomenclature), ou qualification équivalente.
 - **Gardien de la paix** : bac, 17 à moins de 45 ans, nationalité française, casier judiciaire compatible, aptitude médicale (profil médical seuil II).
-- **CRPE** : depuis la session 2026, licence (bac+3) suffit. Le concours à master (bac+5) continue pendant une période de transition (sessions 2026 et 2027).
+- **CRPE** : depuis la session 2026, licence (bac+3) suffit.
 
 ## Conditions par concours (mises à jour pour un M1 de maths)
 
@@ -59,5 +59,4 @@ La demande d'équivalence se fait au moment de l'inscription.
 - **Inspecteur du travail** : licence ou niveau 6.
 - **Inspecteur DGCCRF** : bac+3 minimum, pas de limite d'âge.
 - **Officier de police** : licence ou niveau 6 avant l'entrée en scolarité ; nationalité française ; limites d'âge et dérogations sur le site de la police.
-- **Ingénieur d'études ITRF** : niveau 6 minimum (licence, BUT) ; assistant ingénieur : niveau 5 (BTS, DUT) ; ingénieur de recherche : niveau 7.
-- **INSEE attaché statisticien** : bac+2 minimum, via classes préparatoires (concours commun INP, Mathématiques MP/MPI/PC/PSI).
+- **Ingénieur d'études ITRF** : niveau 6 minimum (licence, BUT) ; assistant ingénieur : niveau 5 (BTS, DUT) .

@@ -6,7 +6,6 @@ Recherche faite le 4 décembre 2026. Sujet : tous les concours accessibles avec 
 
 - Un M1 (maîtrise, bac+4) est classé **niveau 6** (même niveau que la licence). Le M2 est classé niveau 7.
 - Donc tu peux passer tous les concours externes qui demandent **une licence / bac+3 / niveau 6** (catégorie A "licence") et tous ceux d'en dessous (B, C).
-- Tu ne peux pas passer seul les concours qui exigent un **master (niveau 7)** : ingénieur de recherche (ITRF), concours Météo-France « sur titres », CAPES « bac+5 » (sauf si tu es inscrit en M2).
 - Les dates changent chaque année et plusieurs inscriptions 2027 sont déjà closes (voir tableau).
 
 ## Tableau : concours de catégorie A accessibles avec un M1 de maths
@@ -24,17 +23,8 @@ Recherche faite le 4 décembre 2026. Sujet : tous les concours accessibles avec 
 | **Attaché d'administration de l'État (IRA)** | État | licence | pas d'option maths (cas pratique) | session 2026 : inscriptions 9 fév. au 9 mars, écrit 21 avril |
 | **Attaché territorial** | Territoriale | licence | pas d'option maths (spécialité « analyste » possible) | calendriers des centres de gestion |
 | **Ingénieur d'études (ITRF)** | État (enseignement supérieur, recherche) | niveau 6 minimum (licence) | selon la branche d'activité (BAP) | campagne annuelle ITRF |
-| **Attaché statisticien INSEE** | État | bac+2 minimum, mais recrutement via classes prépas (concours commun INP) | concours « Mathématiques » | inscriptions en décembre-janvier ; voir insee.fr |
 
 Concours de niveau inférieur aussi ouverts avec un M1 (catégories B et C) : rédacteur territorial, secrétaire administratif (SAENES), gardien de la paix, adjoint administratif, technicien territorial. Ils sont décrits dans `programmes.md`.
-
-## Concours qui ne sont PAS accessibles avec un M1 seul
-
-- **Ingénieur territorial** (externe) : il faut un diplôme d'ingénieur (ou d'architecte), pas un M1 universitaire (décret 2016-206).
-- **Ingénieur de recherche (ITRF)** : niveau 7 (master) minimum.
-- **Météo-France, concours « sur titres »** : diplôme de niveau 7.
-- **CAPES bac+5** : être inscrit en M2 ou titulaire d'un master.
-- **Ingénieur de la statistique, de l'économie et de la donnée (INSEE)** : réservé aux titulaires d'un doctorat (concours externe 2027).
 
 ## Fichiers
 
@@ -48,4 +38,4 @@ Concours de niveau inférieur aussi ouverts avec un M1 (catégories B et C) : r�
 - Salaires = traitement indiciaire **brut** de base sauf indication « net ». Les primes s'ajoutent.
 - Certaines sources sont des sites de préparation ou des syndicats (marqués dans `sources.md`).
 - Les dates de session 2026 et 2027 sont celles publiées au 4 décembre 2026 ; les sessions suivantes ne sont pas encore connues.
-- Non vérifié dans cette recherche : agrégation de mathématiques, concours de l'armée, banque de France et autres organismes. Les concours d'ingénieur de l'État (corps des Mines, Ponts) passent par les grandes écoles.
+- Non vérifié dans cette recherche : agrégation de mathématiques, concours de l'armée, banque de France et autres organismes. 

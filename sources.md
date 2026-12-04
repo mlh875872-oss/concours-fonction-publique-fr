@@ -15,7 +15,6 @@
 ## Concours accessibles avec un M1 (ajoutés)
 - Météo-France, concours spécial 1re année de master : https://meteofrance.fr/enm/admission/ingenieur-meteo-concours-special-1re-annee-de-master
 - Note d'information Météo-France 2026 : https://meteofrance.fr/sites/default/files/files/editorial/note_info_ITMSp%C3%A9_2026.pdf
-- Concours externe spécial sur titres Météo-France (niveau 7) : https://meteofrance.fr/enm/admission/ingenieur-meteo-concours-special-sur-titre
 - CAPES (devenirenseignant.gouv.fr) : https://www.devenirenseignant.gouv.fr/enseigner-au-college-ou-au-lycee-general-le-capes-1394
 - CAPES maths 2027, WikiPrépa (non officiel) : https://wikiprepa.fr/capes-maths-2027/
 - Inspecteur des Finances publiques (DGFiP) : https://rejoindrelesfinancespubliques.economie.gouv.fr/rejoindre-les-finances-publiquesdes-concours-pour-tous-les-niveaux-detudes/devenez-inspecteur-des
@@ -26,10 +25,6 @@
 - Inspecteur DGCCRF (DEETS Martinique) : https://martinique.deets.gouv.fr/Concours-et-recrutement-Devenez-inspecteur-inspectrice-de-la-DGCCRF
 - Officier de police, concours externe : https://www.police-nationale.interieur.gouv.fr/nous-rejoindre/nos-voies-dacces/devenir-policier/off/ext
 - Diplômes requis ITRF : https://www.enseignementsup-recherche.gouv.fr/fr/recrutements/itrf/diplomes
-- Attaché statisticien externe, INSEE : https://www.insee.fr/fr/information/4768691
-- Attachés statisticiens de l'INSEE : https://www.insee.fr/fr/information/8615308
-- Ingénieur de la statistique (doctorat), portail de la fonction publique : https://www.fonction-publique.gouv.fr/devenir-agent-public/calendrier-general-concours/ingenieurs-de-la-statistique-de-leconomie-et-de-la-donnee-stagiaires-0
-- Ingénieur territorial, décret 2016-206 : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032111761/2026-02-23
 
 ## Centres de gestion
 - Brochure rédacteur territorial, concours 2027 (CDG06) : https://www.cdg06.fr/app/uploads/1/2026/10/Redacteur-Concours-2027.pdf

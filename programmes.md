@@ -27,8 +27,6 @@ Source : wikiprepa.fr (10/11/2026, texte reprenant l'arrêté du 17 avril 2025) 
 
 Programme 2027 des écrits : tronc commun des licences de maths (logique et ensembles, nombres complexes, analyse à une et deux variables, intégration et équations différentielles, suites et séries, algèbre linéaire, géométrie, arithmétique et polynômes, groupes, espaces euclidiens, dénombrement, probabilités et statistique). L'exercice de l'oral 1 porte sur le cycle terminal du lycée.
 
-Version bac+5 (dernière en 2027) : 2 écrits de 5 h (coef. 2 chacun), leçon (coef. 5), entretien (coef. 3). Accessible seulement si tu es inscrit en M2 ou diplômé d'un master.
-
 Calendrier 2027 : inscriptions closes le 25 novembre 2026 ; écrits du 9 au 19 mars 2027. Troisième concours : 5 ans d'activité privée, sans condition de diplôme.
 
 Après le concours bac+3 : master M2E en 2 ans. Élève fonctionnaire environ 1 400 € net par mois la 1re année, fonctionnaire stagiaire environ 1 800 € net la 2e année (source : wikiprepa citant le ministère).
@@ -92,9 +90,6 @@ Voir la partie 2 ci-dessous (écrits : composition coefficient 3, note de 4 h co
 
 Source : enseignementsup-recherche.gouv.fr. Concours externe ouvert au niveau 6 minimum. Les concours sont organisés chaque année par branche d'activité professionnelle (BAP) et par emploi-type dans les universités et organismes de recherche. Le détail des épreuves dépend de l'emploi-type et n'a pas été relevé ici : consulter l'arrêté d'ouverture de chaque session.
 
-### Attaché statisticien de l'INSEE
-
-Source : insee.fr. Recrutement des externes par trois concours liés aux classes préparatoires (Mathématiques : concours commun INP, 26 à 27 places ; Économie et sciences sociales B/L ; Économie et gestion D2). Ce n'est donc pas un concours ouvert directement à partir d'un M1. Les lauréats suivent la formation de l'Ensai.
 
 ---
 
@@ -177,8 +172,7 @@ Source : police-nationale.interieur.gouv.fr. Depuis l'arrêté du 18 mars 2024, 
 
 Source : devenirenseignant.gouv.fr (mis à jour en décembre 2026).
 
-- Concours externe bac+3 (depuis la session 2026) : 2 épreuves écrites d'admissibilité et 2 épreuves orales d'admission.
-- Concours externe bac+5 (session 2027) : 3 écrits et 2 oraux, plus un oral facultatif.
+- Concours externe bac+3 : 2 épreuves écrites d'admissibilité et 2 épreuves orales d'admission.
 - 3e concours et second concours interne : 2 écrits et 2 oraux.
 - Programmes officiels et sujets des années précédentes : sur devenirenseignant.gouv.fr. Le programme exact de chaque épreuve n'a pas été recopié ici.
 
